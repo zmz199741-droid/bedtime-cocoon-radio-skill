@@ -1,0 +1,12 @@
+node_modules/
+.tmp*/
+*.mp3
+*.sqlite
+cocoon_snapshot.json
+podcast_config.json
+podcast_episodes.json
+feishu_config.json
+episodes_history.json
+*_audio/
+*_manifest.json
+.env
