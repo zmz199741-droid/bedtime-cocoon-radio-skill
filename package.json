@@ -1,0 +1,12 @@
+{
+  "name": "bedtime-cocoon-radio-skill",
+  "version": "1.0.0",
+  "description": "AI Agent Skill for building a personal nightly Bedtime Cocoon-Breaking Podcast (Text + Audio + GitHub Pages RSS + Optional Feishu).",
+  "private": false,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.0.4"
+  }
+}
